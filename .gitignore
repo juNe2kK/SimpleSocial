@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+myenv/
+venv/
+env/
+.venv/
+
+# Django
+db.sqlite3
+media/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Static files
+staticfiles/
+
+# Environment variables
+.env
+
+# Python cache
+*.egg-info/
