@@ -5,7 +5,7 @@
     <form id="postform" action="{% url 'posts:create' %}" method="post">
         {% csrf_token %}
         {% bootstrap_form form %}
-        <input type="submit" value="Post">
+        <input type="submit" value="Post" class="btn btn-primary ">
 
     </form>
 
