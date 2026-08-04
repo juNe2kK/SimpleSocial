@@ -1,0 +1,144 @@
+/* ======================================
+   GLOBAL
+====================================== */
+
+html,
+body{
+    min-height:100%;
+    background:#f8f9fa;
+    color:#212529;
+    font-family:"Montserrat",sans-serif;
+}
+/* ======================================
+   BACKGROUND CANVAS
+====================================== */
+
+#canvas{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    z-index:0;
+}
+
+/* ======================================
+   NAVBAR
+====================================== */
+
+.mynav{
+    background:rgba(0,0,0,.35);
+    backdrop-filter:blur(10px);
+}
+
+.navbar-brand{
+    font-family:"Russo One",sans-serif;
+    font-size:28px;
+    color:white !important;
+}
+
+.nav-link{
+    color:white !important;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#58a6ff !important;
+}
+
+/* ======================================
+   HOME PAGE
+====================================== */
+
+.mycontent{
+    min-height:85vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.mycontent h1{
+    font-size:72px;
+    font-family:"Russo One",sans-serif;
+}
+
+.mycontent p{
+    color:#c9d1d9;
+    font-size:22px;
+}
+
+/* ======================================
+   CARDS
+====================================== */
+
+.card{
+    background:rgba(255,255,255,.08);
+    border:none;
+    color:white;
+    backdrop-filter:blur(8px);
+}
+
+/* ======================================
+   POSTS
+====================================== */
+
+.post{
+    background:rgba(255,255,255,.08);
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+}
+
+.container,
+.container-fluid,
+.navbar{
+    position:relative;
+    z-index:2;
+}
+
+.hero{
+    text-align:center;
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:64px;
+    font-family:"Russo One",sans-serif;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    color:#d0d0d0;
+    margin-bottom:35px;
+}
+
+/* NAVBAR */
+
+.mynav{
+    background: rgba(20,20,30,0.95);
+    border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.navbar-brand{
+    color:white !important;
+    font-family:"Russo One", sans-serif;
+    font-size:28px;
+}
+
+.nav-link{
+    color:white !important;
+    font-weight:500;
+}
+
+.nav-link:hover{
+    color:#58a6ff !important;
+}
+
+.navbar-toggler{
+    border-color:white;
+}
+
+.navbar-toggler-icon{
+    filter: invert(1);
+}
