@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌐 SimpleSocial
+# 🌐 StarSocial
 
 A modern social networking web application built with Django that enables users to create accounts, join communities, and share posts in an intuitive social platform.
 
